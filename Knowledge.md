@@ -1,5 +1,4 @@
-Welcome to the bridgetong.github.io wiki!
-# 集锦
+### Welcome to the bridgetong.github.io wiki!
 
 > 毕业之际，论文写作与工作慢慢的提上了日程，不知道一年半之后的自己将身在何方，就像一年半前本科毕业也不知道自己会来到汕头。时光匆匆，仅以此零星片语记录这些时光。
 >
