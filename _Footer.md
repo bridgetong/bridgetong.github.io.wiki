@@ -1,4 +1,4 @@
-`function T=Transtionmatrix(elementnumber,informlist_element)
+```function T=Transtionmatrix(elementnumber,informlist_element)
 %该函数计算单元的转换矩阵
 %输入单元信息列阵informent_element、单元编号elementnumber
 %输出单元转换矩阵
@@ -94,4 +94,4 @@ for i=1:informlist_element(end,1)
          end
      end
 end
-end`
+end```
